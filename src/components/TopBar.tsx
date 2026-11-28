@@ -33,7 +33,7 @@ export function TopBar({
         }}
         className="text-lg font-bold tracking-tight text-[#F4F4F5] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FF4F28] rounded"
       >
-        Trama
+        Dithering
       </a>
 
       {/* Zone 2: Minimal step state or return action */}

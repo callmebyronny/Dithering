@@ -310,11 +310,11 @@ export const StudioWorkspace = forwardRef<StudioWorkspaceHandle, StudioWorkspace
     };
 
     const triggerDownload = (blob: Blob, ext: string) => {
-      const baseName = media.name.replace(/\.[^.]+$/, '') || 'trama';
+      const baseName = media.name.replace(/\.[^.]+$/, '') || 'dithering';
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `trama-${baseName}.${ext}`;
+      a.download = `dithering-${baseName}.${ext}`;
       document.body.appendChild(a);
       a.click();
       a.remove();
