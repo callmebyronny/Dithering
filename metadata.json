@@ -1,0 +1,6 @@
+{
+  "name": "Trama",
+  "description": "Estúdio minimalista de dithering e gradient maps em tempo real para imagens e vídeos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
